@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eid Card - Beautiful Envelope</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;700&family=Allura&family=Pinyon+Script&family=Parisienne&family=Alex+Brush&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Floating stars -->
+  <div class="stars-container" id="starsContainer"></div>
+
+  <!-- Moon -->
+  <svg class="moon" width="180" height="180" viewBox="0 0 200 200">
+    <defs>
+      <radialGradient id="moonGradient" cx="40%" cy="40%">
+        <stop offset="0%" style="stop-color:#fff9e6;stop-opacity:1" />
+        <stop offset="50%" style="stop-color:#f4e4c1;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0.9" />
+      </radialGradient>
+      <filter id="moonGlow">
+        <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+        <feMerge>
+          <feMergeNode in="coloredBlur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    <!-- Moon circle -->
+    <circle cx="100" cy="100" r="70" fill="url(#moonGradient)" filter="url(#moonGlow)"/>
+    <!-- Craters -->
+    <circle cx="75" cy="80" r="12" fill="#d4af37" opacity="0.3"/>
+    <circle cx="110" cy="95" r="8" fill="#d4af37" opacity="0.25"/>
+    <circle cx="85" cy="115" r="10" fill="#d4af37" opacity="0.3"/>
+    <circle cx="120" cy="75" r="6" fill="#d4af37" opacity="0.2"/>
+    <circle cx="95" cy="105" r="7" fill="#d4af37" opacity="0.25"/>
+    <!-- Highlight -->
+    <ellipse cx="80" cy="70" rx="25" ry="30" fill="#ffffff" opacity="0.15"/>
+  </svg>
+
+  <!-- Decorative flowers in corners - Left side -->
+  <svg class="corner-flower left-1" width="120" height="120" viewBox="0 0 150 150">
+    <g transform="translate(75, 75)">
+      <!-- Petals -->
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(315)"/>
+      <!-- Center -->
+      <circle cx="0" cy="0" r="12" fill="#d4af37"/>
+      <circle cx="0" cy="0" r="8" fill="#f4e4c1"/>
+    </g>
+  </svg>
+
+  <svg class="corner-flower left-2" width="100" height="100" viewBox="0 0 150 150">
+    <g transform="translate(75, 75)">
+      <!-- Petals -->
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(315)"/>
+      <!-- Center -->
+      <circle cx="0" cy="0" r="12" fill="#d4af37"/>
+      <circle cx="0" cy="0" r="8" fill="#f4e4c1"/>
+    </g>
+  </svg>
+
+  <!-- Right side flowers -->
+  <svg class="corner-flower right-1" width="120" height="120" viewBox="0 0 150 150">
+    <g transform="translate(75, 75)">
+      <!-- Petals -->
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(315)"/>
+      <!-- Center -->
+      <circle cx="0" cy="0" r="12" fill="#d4af37"/>
+      <circle cx="0" cy="0" r="8" fill="#f4e4c1"/>
+    </g>
+  </svg>
+
+  <svg class="corner-flower right-2" width="100" height="100" viewBox="0 0 150 150">
+    <g transform="translate(75, 75)">
+      <!-- Petals -->
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-35" rx="15" ry="30" fill="#f5e6d3" opacity="0.95" transform="rotate(315)"/>
+      <!-- Center -->
+      <circle cx="0" cy="0" r="12" fill="#d4af37"/>
+      <circle cx="0" cy="0" r="8" fill="#f4e4c1"/>
+    </g>
+  </svg>
+
+  <h1>A Message For You</h1>
+
+  <div class="container" id="container">
+    
+    <!-- Sparkles -->
+    <div class="sparkles">
+      <div class="sparkle"></div>
+      <div class="sparkle"></div>
+      <div class="sparkle"></div>
+      <div class="sparkle"></div>
+      <div class="sparkle"></div>
+      <div class="sparkle"></div>
+    </div>
+
+    <!-- Card (hidden initially) -->
+    <div class="card">
+      <div class="card-title">Eid Mubarak</div>
+      <div class="card-divider"></div>
+      <p class="card-text">
+        May the magic of this Eid bring lots of<br>
+        happiness in your life and may you celebrate<br>
+        it with all your close friends & family.<br>
+        Have a blessed Eid!
+      </p>
+      <div class="card-heart">❤️</div>
+    </div>
+
+    <!-- Envelope -->
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="flap-left"></div>
+      <div class="flap-right"></div>
+      <div class="flap-bottom"></div>
+      <div class="flap-top"></div>
+      <div class="seal">❤️</div>
+      <div class="click-label" id="clickLabel">Click to Open</div>
+    </div>
+
+  </div>
+  <script src="./js.js"></script>
+</body>
+</html>
